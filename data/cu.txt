@@ -424,6 +424,7 @@ ip prefix-list NN permit 60.30.40.0/23
 ip prefix-list NN permit 60.30.240.0/24
 ip prefix-list NN permit 60.31.0.0/16
 ip prefix-list NN permit 60.208.0.0/13
+ip prefix-list NN permit 60.211.255.0/24
 ip prefix-list NN permit 60.212.53.0/24
 ip prefix-list NN permit 60.213.44.0/24
 ip prefix-list NN permit 60.215.138.0/24
