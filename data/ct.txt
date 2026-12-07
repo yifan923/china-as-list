@@ -734,7 +734,6 @@ ip prefix-list NN permit 101.246.176.0/20
 ip prefix-list NN permit 101.248.0.0/15
 ip prefix-list NN permit 101.248.0.0/16
 ip prefix-list NN permit 101.251.32.0/19
-ip prefix-list NN permit 101.251.80.0/20
 ip prefix-list NN permit 101.254.0.0/19
 ip prefix-list NN permit 103.1.8.0/22
 ip prefix-list NN permit 103.5.192.0/22
@@ -2134,7 +2133,6 @@ ip prefix-list NN permit 203.119.28.0/24
 ip prefix-list NN permit 203.119.29.0/24
 ip prefix-list NN permit 203.119.113.0/24
 ip prefix-list NN permit 203.119.114.0/23
-ip prefix-list NN permit 203.134.240.0/21
 ip prefix-list NN permit 203.144.96.0/19
 ip prefix-list NN permit 203.148.64.0/20
 ip prefix-list NN permit 203.148.64.0/24
