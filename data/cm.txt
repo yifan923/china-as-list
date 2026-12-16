@@ -3071,6 +3071,7 @@ ip prefix-list NN permit 111.0.0.0/10
 ip prefix-list NN permit 111.4.0.0/16
 ip prefix-list NN permit 111.4.0.0/19
 ip prefix-list NN permit 111.4.0.0/23
+ip prefix-list NN permit 111.4.2.0/24
 ip prefix-list NN permit 111.4.3.0/24
 ip prefix-list NN permit 111.4.4.0/24
 ip prefix-list NN permit 111.4.5.0/24
