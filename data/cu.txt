@@ -1004,6 +1004,7 @@ ip prefix-list NN permit 116.149.0.0/17
 ip prefix-list NN permit 116.149.128.0/17
 ip prefix-list NN permit 116.153.0.0/16
 ip prefix-list NN permit 116.154.0.0/15
+ip prefix-list NN permit 116.157.0.0/16
 ip prefix-list NN permit 116.161.0.0/16
 ip prefix-list NN permit 116.162.0.0/16
 ip prefix-list NN permit 116.163.0.0/18
@@ -1537,8 +1538,6 @@ ip prefix-list NN permit 210.22.59.0/24
 ip prefix-list NN permit 210.22.199.0/24
 ip prefix-list NN permit 210.25.0.0/18
 ip prefix-list NN permit 210.25.64.0/18
-ip prefix-list NN permit 210.51.24.0/21
-ip prefix-list NN permit 210.51.32.0/19
 ip prefix-list NN permit 210.51.212.0/22
 ip prefix-list NN permit 210.53.6.0/24
 ip prefix-list NN permit 210.73.202.0/23
@@ -1939,7 +1938,6 @@ ip prefix-list NN permit 220.250.118.0/23
 ip prefix-list NN permit 220.250.120.0/23
 ip prefix-list NN permit 220.250.122.0/23
 ip prefix-list NN permit 220.250.124.0/23
-ip prefix-list NN permit 220.250.126.0/23
 ip prefix-list NN permit 220.250.127.0/24
 ip prefix-list NN permit 221.0.0.0/15
 ip prefix-list NN permit 221.0.78.0/24
@@ -2042,6 +2040,7 @@ ip prefix-list NN permit 221.13.132.0/24
 ip prefix-list NN permit 221.13.137.0/24
 ip prefix-list NN permit 221.13.146.0/24
 ip prefix-list NN permit 221.14.0.0/15
+ip prefix-list NN permit 221.14.18.0/24
 ip prefix-list NN permit 221.14.91.0/24
 ip prefix-list NN permit 221.14.135.0/24
 ip prefix-list NN permit 221.133.240.0/20
