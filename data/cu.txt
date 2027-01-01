@@ -1295,6 +1295,7 @@ ip prefix-list NN permit 124.92.0.0/14
 ip prefix-list NN permit 124.93.0.0/16
 ip prefix-list NN permit 124.93.212.0/22
 ip prefix-list NN permit 124.128.0.0/13
+ip prefix-list NN permit 124.128.64.0/24
 ip prefix-list NN permit 124.133.251.0/24
 ip prefix-list NN permit 124.152.0.0/16
 ip prefix-list NN permit 124.160.0.0/16
